@@ -1,0 +1,124 @@
+.component-editor {
+  width: 300px;
+  background-color: var(--background-light);
+  border-left: 1px solid var(--border-color);
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: inset 5px 0 10px -5px rgba(0, 0, 0, 0.05);
+}
+
+.component-editor h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  font-weight: 600;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color);
+  text-transform: capitalize;
+  position: relative;
+}
+
+.component-editor h3::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background-color: var(--primary-color);
+  border-radius: 3px;
+}
+
+.editor-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.editor-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.editor-field label {
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.editor-field input[type="text"],
+.editor-field textarea {
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-small);
+  font-size: 0.95rem;
+  transition: all var(--transition-fast);
+  background-color: var(--background-white);
+  color: var(--text-primary);
+}
+
+.editor-field input[type="color"] {
+  padding: 2px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.editor-field input[type="text"]:focus,
+.editor-field textarea:focus {
+  outline: none;
+  border-color: var(--primary-light);
+  box-shadow: 0 0 0 2px rgba(63, 81, 181, 0.2);
+}
+
+.editor-field textarea {
+  min-height: 80px;
+  resize: vertical;
+  line-height: 1.4;
+}
+
+.delete-button {
+  margin-top: 24px;
+  padding: 10px 16px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: var(--radius-small);
+  cursor: pointer;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+  width: 100%;
+}
+
+.delete-button:hover {
+  background-color: #e53935;
+  box-shadow: 0 2px 8px rgba(244, 67, 54, 0.3);
+}
+
+.delete-button:active {
+  transform: translateY(1px);
+}
+
+.editor-section {
+  margin-bottom: 20px;
+}
+
+.editor-section-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--border-color);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .component-editor {
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid var(--border-color);
+    padding: 15px;
+  }
+}
