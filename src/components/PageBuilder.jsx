@@ -80,6 +80,184 @@ const PageBuilder = () => {
           description: 'Product description goes here',
           style: { width: '200px', border: '1px solid #e0e0e0', borderRadius: '8px', padding: '12px', boxShadow: '0 2px 8px rgba(0,0,0,0.1)' }
         };
+      case 'hero-banner':
+        return {
+          ...baseComponent,
+          title: 'Welcome to Our Store',
+          subtitle: 'Discover amazing products at great prices',
+          backgroundImage: 'https://via.placeholder.com/1200x400',
+          titleColor: '#ffffff',
+          subtitleColor: '#ffffff',
+          buttonText: 'Shop Now',
+          buttonColor: '#f50057',
+          buttonTextColor: '#ffffff',
+          alt: 'Hero Banner',
+          overlay: true,
+          textShadow: true,
+          showBadge: false,
+          badgeText: 'New Collection',
+          badgeColor: '#f50057',
+          titleSize: '32px',
+          subtitleSize: '18px',
+          horizontalAlignment: 'center',
+          verticalAlignment: 'center',
+          textAlignment: 'center',
+          style: { 
+            width: '100%', 
+            height: '300px', 
+            position: 'relative', 
+            overflow: 'hidden',
+            borderRadius: '8px'
+          }
+        };
+      case 'category-tile':
+        return {
+          ...baseComponent,
+          title: 'Category Name',
+          image: 'https://via.placeholder.com/200x100',
+          style: { 
+            width: '150px', 
+            border: '1px solid #e0e0e0', 
+            borderRadius: '8px', 
+            overflow: 'hidden',
+            backgroundColor: '#ffffff'
+          }
+        };
+      case 'featured-products':
+        return {
+          ...baseComponent,
+          title: 'Featured Products',
+          products: [
+            { name: 'Product 1', price: '$19.99', image: 'https://via.placeholder.com/150' },
+            { name: 'Product 2', price: '$24.99', image: 'https://via.placeholder.com/150' },
+            { name: 'Product 3', price: '$29.99', image: 'https://via.placeholder.com/150' }
+          ],
+          style: { 
+            width: '500px', 
+            padding: '15px',
+            backgroundColor: '#ffffff',
+            borderRadius: '8px',
+            border: '1px solid #e0e0e0'
+          }
+        };
+      case 'testimonial':
+        return {
+          ...baseComponent,
+          quote: "This product changed my life! I couldn't be happier with my purchase.",
+          author: "Jane Doe",
+          position: "Verified Buyer",
+          rating: 5,
+          showAvatar: false,
+          avatarUrl: 'https://via.placeholder.com/60',
+          style: { 
+            width: '300px', 
+            padding: '20px',
+            backgroundColor: '#ffffff',
+            borderRadius: '8px',
+            border: '1px solid #e0e0e0',
+            textAlign: 'center'
+          }
+        };
+      case 'promotion-banner':
+        return {
+          ...baseComponent,
+          title: 'Special Offer!',
+          description: 'Use code SAVE20 for 20% off your first order',
+          backgroundColor: '#f5f7fa',
+          titleColor: '#212121',
+          textColor: '#757575',
+          buttonText: 'Shop Now',
+          buttonColor: '#f50057',
+          buttonTextColor: '#ffffff',
+          style: { 
+            width: '100%', 
+            padding: '15px',
+            borderRadius: '8px',
+            border: '1px solid #e0e0e0'
+          }
+        };
+      case 'newsletter-signup':
+        return {
+          ...baseComponent,
+          title: 'Subscribe to our Newsletter',
+          description: 'Stay updated with our latest offers and products',
+          placeholder: 'Enter your email',
+          buttonText: 'Subscribe',
+          buttonColor: '#3f51b5',
+          backgroundColor: '#f5f7fa',
+          style: { 
+            width: '400px', 
+            borderRadius: '8px',
+            border: '1px solid #e0e0e0'
+          }
+        };
+      case 'social-proof':
+        return {
+          ...baseComponent,
+          title: 'Trusted by',
+          logos: [
+            { name: 'Partner 1', url: 'https://via.placeholder.com/80' },
+            { name: 'Partner 2', url: 'https://via.placeholder.com/80' },
+            { name: 'Partner 3', url: 'https://via.placeholder.com/80' },
+            { name: 'Partner 4', url: 'https://via.placeholder.com/80' }
+          ],
+          style: { 
+            width: '400px', 
+            padding: '20px',
+            backgroundColor: '#ffffff',
+            borderRadius: '8px',
+            border: '1px solid #e0e0e0'
+          }
+        };
+      case 'product-grid':
+        return {
+          ...baseComponent,
+          title: 'Our Products',
+          columns: 3,
+          products: [
+            { name: 'Product 1', price: '$19.99', image: 'https://via.placeholder.com/150', description: 'Short description' },
+            { name: 'Product 2', price: '$24.99', image: 'https://via.placeholder.com/150', description: 'Short description' },
+            { name: 'Product 3', price: '$29.99', image: 'https://via.placeholder.com/150', description: 'Short description' },
+            { name: 'Product 4', price: '$34.99', image: 'https://via.placeholder.com/150', description: 'Short description' },
+            { name: 'Product 5', price: '$39.99', image: 'https://via.placeholder.com/150', description: 'Short description' },
+            { name: 'Product 6', price: '$44.99', image: 'https://via.placeholder.com/150', description: 'Short description' }
+          ],
+          style: { 
+            width: '600px', 
+            padding: '20px',
+            backgroundColor: '#ffffff',
+            borderRadius: '8px',
+            border: '1px solid #e0e0e0'
+          }
+        };
+      case 'video-embed':
+        return {
+          ...baseComponent,
+          title: 'Product Demo',
+          videoUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ', // Example YouTube URL
+          caption: 'Watch our product in action',
+          style: { 
+            width: '400px', 
+            borderRadius: '8px',
+            overflow: 'hidden',
+            border: '1px solid #e0e0e0'
+          }
+        };
+      case 'countdown-timer':
+        return {
+          ...baseComponent,
+          title: 'Sale Ends In:',
+          endDate: new Date(Date.now() + 86400000 * 3).toISOString(), // 3 days from now
+          backgroundColor: '#3f51b5',
+          textColor: '#ffffff',
+          style: { 
+            width: '300px', 
+            padding: '15px',
+            backgroundColor: '#ffffff',
+            borderRadius: '8px',
+            border: '1px solid #e0e0e0'
+          }
+        };
       default:
         return baseComponent;
     }
